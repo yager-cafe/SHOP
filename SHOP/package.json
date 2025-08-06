@@ -1,0 +1,16 @@
+{
+  "name": "shopshelf",
+  "version": "1.0.0",
+  "description": "ShopShelf inventory and catalogue web app",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "lowdb": "^6.0.1",
+    "uuid": "^9.0.0",
+    "cors": "^2.8.5"
+  }
+}
